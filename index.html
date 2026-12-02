@@ -118,7 +118,6 @@
                 <a href="#highlights" class="hover:text-bronze transition-colors">重點風采</a>
                 <a href="#gallery" class="hover:text-bronze transition-colors">影像追憶館</a>
                 <a href="#tribute" class="hover:text-bronze transition-colors">點燈獻花</a>
-                <a href="#guestbook" class="hover:text-bronze transition-colors">追思留言</a>
             </nav>
 
             <!-- 靜謐琴音開關 -->
@@ -135,7 +134,6 @@
             <a href="#highlights" class="hover:text-bronze py-1">重點風采</a>
             <a href="#gallery" class="hover:text-bronze py-1">影像追憶</a>
             <a href="#tribute" class="hover:text-bronze py-1">點燈獻花</a>
-            <a href="#guestbook" class="hover:text-bronze py-1">追思留言</a>
         </div>
     </header>
 
@@ -195,9 +193,6 @@
                 </a>
                 <a href="#tribute" class="px-6 py-2.5 rounded-full bg-bronze text-white font-serif-title text-sm tracking-wider hover:bg-bronzeDark transition-all shadow-sm flex items-center space-x-2">
                     <span>🕯️ 線上點燈獻花</span>
-                </a>
-                <a href="#guestbook" class="px-6 py-2.5 rounded-full bg-lily border border-bronze/40 text-ink font-serif-title text-sm tracking-wider hover:bg-paperDark transition-all shadow-sm flex items-center space-x-2">
-                    <span>✍️ 留下追思感言</span>
                 </a>
             </div>
         </div>
@@ -483,61 +478,6 @@
             <!-- 互動即時回饋訊息 -->
             <div id="tributeFeedback" class="mt-5 min-h-[24px] text-sm font-serif-title text-bronzeDark transition-opacity duration-300 opacity-0">
                 感謝您的心意，祈福心燈已為周主秘點亮。
-            </div>
-        </div>
-    </section>
-
-    <!-- 分隔線 -->
-    <div class="max-w-5xl mx-auto px-4">
-        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
-    </div>
-
-    <!-- 追思留言簿 (Condolence Guestbook) -->
-    <section id="guestbook" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-        <div class="text-center mb-12">
-            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Condolence Guestbook</span>
-            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">追思留言簿</h2>
-            <p class="text-sm text-inkLight mt-3">寫下您與周萬順主秘相處的點滴回憶與思念，讓這份溫暖長留於此。</p>
-            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- 左側：撰寫追思表單 -->
-            <div class="lg:col-span-5 bg-lily border border-bronze/25 rounded-2xl p-6 sm:p-7 shadow-sm lg:sticky lg:top-24">
-                <h3 class="font-serif-title text-lg font-bold text-ink mb-5 pb-3 border-b border-bronze/15 flex items-center space-x-2">
-                    <span class="text-bronze">✒️</span>
-                    <span>敬撰追思感言</span>
-                </h3>
-                <form id="condolenceForm" onsubmit="submitCondolence(event)" class="space-y-4">
-                    <div>
-                        <label for="visitorName" class="block text-xs font-serif-title text-inkLight mb-1.5">您的姓名 / 署名 <span class="text-red-700">*</span></label>
-                        <input type="text" id="visitorName" required maxlength="30" placeholder="例如：王大明 或 財政及經濟委員會後進" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors">
-                    </div>
-                    <div>
-                        <label for="visitorRelation" class="block text-xs font-serif-title text-inkLight mb-1.5">與周主秘的淵源</label>
-                        <select id="visitorRelation" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors">
-                            <option value="監察院同仁">監察院同仁</option>
-                            <option value="受提攜後進">受提攜後進</option>
-                            <option value="親屬好友">親屬好友</option>
-                            <option value="愛心會與公益夥伴">愛心會與公益夥伴</option>
-                            <option value="泳池同好夥伴">泳池同好夥伴</option>
-                            <option value="教育界與法治宣導夥伴">教育界與法治宣導夥伴</option>
-                            <option value="社會各界敬悼">社會各界敬悼</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="visitorMessage" class="block text-xs font-serif-title text-inkLight mb-1.5">追思感言 <span class="text-red-700">*</span></label>
-                        <textarea id="visitorMessage" required rows="4" maxlength="500" placeholder="請寫下您對周主任秘書的懷念與祝福..." class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors resize-none"></textarea>
-                    </div>
-                    <button type="submit" class="w-full py-3 rounded-xl bg-bronze text-white font-serif-title text-sm tracking-widest hover:bg-bronzeDark transition-colors shadow-sm">
-                        送出追思留言
-                    </button>
-                </form>
-            </div>
-
-            <!-- 右側：追思留言牆 -->
-            <div class="lg:col-span-7 space-y-5" id="messagesContainer">
-                <!-- 由 JS 渲染預設及新增的追思留言 -->
             </div>
         </div>
     </section>
@@ -1077,8 +1017,7 @@
         // ==========================================
         const STORAGE_KEYS = {
             CANDLES: 'zhou_wanshun_candles_v1',
-            FLOWERS: 'zhou_wanshun_flowers_v1',
-            MESSAGES: 'zhou_wanshun_messages_v1'
+            FLOWERS: 'zhou_wanshun_flowers_v1'
         };
 
         let candleTotal = parseInt(localStorage.getItem(STORAGE_KEYS.CANDLES)) || 128;
@@ -1129,116 +1068,7 @@
         }
 
         // ==========================================
-        // 6. 追思留言簿 (預設真摯留言 + 訪客新增)
-        // ==========================================
-        const defaultMessages = [
-            {
-                name: '財政及經濟委員會 昔日同仁',
-                relation: '監察院同仁',
-                date: '115年11月24日',
-                content: '驚聞周主秘仙逝，全體同仁萬分震驚與不捨。猶記您在財政及經濟委員會擔任主任秘書期間，對每件調查報告與院務協調都親力親為、思慮周密；更常常關心後輩的生活與工作，毫無官架子。您的風範與溫暖，我們永遠銘記在心。'
-            },
-            {
-                name: '受您提攜的晚輩 陳敬上',
-                relation: '受提攜後進',
-                date: '115年11月24日',
-                content: '感謝主秘在公職路上對後進的耐心指導與提攜。每次向您請益，您總是帶著那抹親切溫厚的微笑，春風化雨般為我們指點迷津。看著照片裡您熟悉的笑容，彷彿您未曾遠行。主秘，一路好走！'
-            },
-            {
-                name: '監察院愛心會 同行夥伴',
-                relation: '愛心會與公益夥伴',
-                date: '115年11月25日',
-                content: '還記得跟隨周主秘一起前往愛育發展中心、忠義基金會致贈愛心物資，以及八八風災後南下慰問的點點滴滴。您總是親切彎下身傾聽需求，用最真誠的笑容傳遞溫暖。您的善心與仁厚，將永遠留在我們心中。'
-            },
-            {
-                name: '監察院泳隊 昔日泳伴',
-                relation: '泳池同好夥伴',
-                date: '115年11月25日',
-                content: '懷念在泳池畔與您一起暖身、暢游以及並肩參加中央機關員工運動會的美好時光！您總是那麼自律、充滿朝氣，游完泳後爽朗的笑聲總能感染周遭每一個人。願您在另一個世界依舊自在悠游、無憂無慮。'
-            },
-            {
-                name: '校園法治宣導同行夥伴',
-                relation: '教育界與法治宣導夥伴',
-                date: '115年11月26日',
-                content: '還記得當年隨主秘前往宜蘭頭城國中、台東新生國中與台中鹿寮國中進行法治宣導，您不辭舟車勞頓，只為讓年輕學子了解監察職權與廉政精神。這份對國家與教育的熱忱，令人由衷敬佩。'
-            }
-        ];
-
-        function getMessages() {
-            try {
-                const saved = localStorage.getItem(STORAGE_KEYS.MESSAGES);
-                if (saved) {
-                    const parsed = JSON.parse(saved);
-                    return [...parsed, ...defaultMessages];
-                }
-            } catch (e) {
-                console.error('讀取留言失敗', e);
-            }
-            return defaultMessages;
-        }
-
-        function escapeHTML(str) {
-            return str.replace(/[&<>"']/g, (m) => ({
-                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-            }[m]));
-        }
-
-        function renderMessages() {
-            const container = document.getElementById('messagesContainer');
-            const messages = getMessages();
-
-            container.innerHTML = messages.map(msg => `
-                <div class="bg-lily border border-bronze/20 rounded-2xl p-6 shadow-sm fade-in">
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2.5 border-b border-bronze/10">
-                        <div class="flex items-center space-x-2.5">
-                            <span class="w-8 h-8 rounded-full bg-paperDark border border-bronze/30 flex items-center justify-center font-serif-title text-xs font-bold text-bronzeDark">
-                                ${escapeHTML(msg.name.charAt(0))}
-                            </span>
-                            <div>
-                                <h4 class="font-serif-title text-sm sm:text-base font-bold text-ink">${escapeHTML(msg.name)}</h4>
-                                <span class="text-xs text-bronzeDark">${escapeHTML(msg.relation)}</span>
-                            </div>
-                        </div>
-                        <span class="text-xs text-inkLight font-serif-title">${escapeHTML(msg.date)}</span>
-                    </div>
-                    <p class="text-sm text-ink/90 leading-7 whitespace-pre-line">${escapeHTML(msg.content)}</p>
-                </div>
-            `).join('');
-        }
-
-        function submitCondolence(event) {
-            event.preventDefault();
-            const nameInput = document.getElementById('visitorName');
-            const relationInput = document.getElementById('visitorRelation');
-            const messageInput = document.getElementById('visitorMessage');
-
-            const name = nameInput.value.trim();
-            const relation = relationInput.value;
-            const content = messageInput.value.trim();
-
-            if (!name || !content) return;
-
-            const now = new Date();
-            const rocYear = now.getFullYear() - 1911;
-            const dateStr = `${rocYear}年${now.getMonth() + 1}月${now.getDate()}日`;
-
-            const newEntry = { name, relation, date: dateStr, content };
-
-            try {
-                const existingUserMessages = JSON.parse(localStorage.getItem(STORAGE_KEYS.MESSAGES) || '[]');
-                existingUserMessages.unshift(newEntry);
-                localStorage.setItem(STORAGE_KEYS.MESSAGES, JSON.stringify(existingUserMessages));
-            } catch (e) {
-                console.error('儲存留言失敗', e);
-            }
-
-            nameInput.value = '';
-            messageInput.value = '';
-            renderMessages();
-        }
-
-        // ==========================================
-        // 7. Web Audio API 靜謐鋼琴/古琴環境音合成器
+        // 6. Web Audio API 靜謐鋼琴/古琴環境音合成器
         // ==========================================
         let audioCtx = null;
         let isPlayingAudio = false;
@@ -1329,7 +1159,6 @@
             renderHighlightSection();
             renderGallery('all');
             updateTributeCounters();
-            renderMessages();
         });
     </script>
 </body>
