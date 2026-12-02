@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>德澤永懷．風範長存 —— 敬悼 監察院故周萬順主任秘書 追思紀念網</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F8F6',
+                        paperDark: '#F0EDE6',
+                        ink: '#2C3539',
+                        inkLight: '#525E63',
+                        bronze: '#A68A64',
+                        bronzeDark: '#856C4A',
+                        bronzeLight: '#D8C8B0',
+                        lily: '#FCFBF9'
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 宣紙細膩質感與傳統文人追思美學 */
+        body {
+            background-color: #F9F8F6;
+            color: #2C3539;
+            font-family: 'Noto Sans TC', sans-serif;
+            background-image:
+                radial-gradient(rgba(166, 138, 100, 0.06) 1px, transparent 0),
+                radial-gradient(rgba(44, 53, 57, 0.03) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        .font-serif-title {
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        /* 柔和光暈相框 */
+        .portrait-halo {
+            box-shadow: 0 0 45px rgba(166, 138, 100, 0.28), 0 12px 30px rgba(44, 53, 57, 0.12);
+        }
+
+        /* 燭光搖曳動畫 */
+        @keyframes flicker {
+            0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.92; }
+            25% { transform: scale(1.04) rotate(1deg); opacity: 1; }
+            50% { transform: scale(0.98) rotate(-0.5deg); opacity: 0.88; }
+            75% { transform: scale(1.03) rotate(1.5deg); opacity: 0.98; }
+        }
+        .candle-flame {
+            animation: flicker 3.2s infinite ease-in-out;
+            transform-origin: bottom center;
+        }
+
+        /* 花瓣與光點飄落動畫 */
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 0.85; }
+            100% { transform: translateY(-140px) scale(1.15) rotate(25deg); opacity: 0; }
+        }
+        .floating-petal {
+            position: fixed;
+            pointer-events: none;
+            z-index: 60;
+            animation: floatUp 2.8s ease-out forwards;
+        }
+
+        /* 淡入過渡 */
+        .fade-in {
+            animation: fadeIn 0.7s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 自訂捲軸 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F9F8F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D8C8B0;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A68A64;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-bronze/20 selection:text-ink">
+
+    <!-- 頂部導覽列 -->
+    <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur-md border-b border-bronze/20 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#top" class="flex items-center space-x-2.5 group">
+                <span class="w-8 h-8 rounded-full border border-bronze/50 flex items-center justify-center text-bronze font-serif-title font-semibold text-sm group-hover:bg-bronze group-hover:text-white transition-colors">悼</span>
+                <span class="font-serif-title text-base sm:text-lg font-semibold tracking-wider text-ink">周萬順主任秘書 追思紀念網</span>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-inkLight">
+                <a href="#biography" class="hover:text-bronze transition-colors">生平事略</a>
+                <a href="#highlights" class="hover:text-bronze transition-colors">重點風采</a>
+                <a href="#gallery" class="hover:text-bronze transition-colors">影像追憶館</a>
+                <a href="#tribute" class="hover:text-bronze transition-colors">點燈獻花</a>
+                <a href="#guestbook" class="hover:text-bronze transition-colors">追思留言</a>
+            </nav>
+
+            <!-- 靜謐琴音開關 -->
+            <button id="audioToggleBtn" onclick="toggleAmbientMusic()" class="flex items-center space-x-2 px-3.5 py-1.5 rounded-full border border-bronze/40 bg-lily hover:bg-paperDark text-ink text-xs sm:text-sm transition-all shadow-sm" title="開啟或關閉靜謐追思琴音">
+                <span id="audioIcon" class="text-bronze">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"></path></svg>
+                </span>
+                <span id="audioLabel" class="font-serif-title tracking-wide">開啟靜謐琴音</span>
+            </button>
+        </div>
+        <!-- 手機版快速導覽 -->
+        <div class="md:hidden flex justify-around py-2 bg-paperDark/60 border-t border-bronze/10 text-xs text-inkLight">
+            <a href="#biography" class="hover:text-bronze py-1">生平事略</a>
+            <a href="#highlights" class="hover:text-bronze py-1">重點風采</a>
+            <a href="#gallery" class="hover:text-bronze py-1">影像追憶</a>
+            <a href="#tribute" class="hover:text-bronze py-1">點燈獻花</a>
+            <a href="#guestbook" class="hover:text-bronze py-1">追思留言</a>
+        </div>
+    </header>
+
+    <!-- 首頁橫幅 (Hero Section) -->
+    <section id="top" class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 overflow-hidden">
+        <!-- 典雅花紋背景裝飾 -->
+        <div class="absolute inset-0 pointer-events-none flex justify-center items-center opacity-15">
+            <svg class="w-[620px] h-[620px] text-bronze" viewBox="0 0 200 200" fill="none">
+                <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 3"/>
+                <circle cx="100" cy="100" r="78" stroke="currentColor" stroke-width="0.4"/>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 fade-in">
+            <!-- 古典挽額題字 -->
+            <div class="inline-flex items-center space-x-3 px-5 py-1.5 rounded-full bg-paperDark/90 border border-bronze/30 text-bronzeDark text-xs sm:text-sm font-serif-title tracking-[0.25em] mb-6">
+                <span>德澤永懷</span>
+                <span class="text-bronze">•</span>
+                <span>風範長存</span>
+            </div>
+
+            <h1 class="font-serif-title text-2xl sm:text-4xl md:text-5xl font-bold text-ink tracking-wider leading-snug mb-8">
+                敬悼 監察院故<span class="text-bronzeDark">周萬順</span>主任秘書
+            </h1>
+
+            <!-- 主秘微笑相片與光暈相框 -->
+            <div class="relative mx-auto w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 mb-8">
+                <div class="w-full h-full rounded-full p-2.5 bg-gradient-to-b from-bronze/50 via-lily to-bronze/40 portrait-halo">
+                    <div class="w-full h-full rounded-full overflow-hidden border-2 border-white bg-paperDark relative cursor-pointer" onclick="openLightboxBySrc('small_0275.jpg')" title="點擊檢視大圖">
+                        <img src="small_0275.jpg" alt="周萬順主任秘書慈祥微笑留影" class="w-full h-full object-cover object-[50%_20%] scale-105 transition-transform duration-700 hover:scale-110" onerror="this.onerror=null; this.src='980912_168.jpg';">
+                    </div>
+                </div>
+                <!-- 雅致白百合徽飾 -->
+                <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-lily border border-bronze/30 px-4 py-1 rounded-full shadow-sm flex items-center space-x-1.5">
+                    <svg class="w-4 h-4 text-bronze" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C13.5 5.5 16.5 7 20 7.5C17 9.5 16 12.5 16.5 16C13.5 14 10.5 14 7.5 16C8 12.5 7 9.5 4 7.5C7.5 7 10.5 5.5 12 2Z" opacity="0.85"/>
+                        <circle cx="12" cy="18" r="2.2"/>
+                    </svg>
+                    <span class="text-xs font-serif-title text-inkLight tracking-widest">永遠懷念</span>
+                </div>
+            </div>
+
+            <!-- 追思引文 -->
+            <blockquote class="max-w-2xl mx-auto">
+                <p class="font-serif-title text-lg sm:text-xl md:text-2xl text-ink/90 leading-relaxed tracking-wide mb-4">
+                    「一生奉獻監察志業，提攜後進春風化雨；<br class="hidden sm:inline">音容雖杳，典範長留人間。」
+                </p>
+                <footer class="text-xs sm:text-sm text-inkLight tracking-widest font-serif-title">
+                    —— 謹以此網，寄託親友與監察院同仁無盡哀思
+                </footer>
+            </blockquote>
+
+            <!-- 快速互動按鈕 -->
+            <div class="mt-9 flex flex-wrap justify-center gap-3 sm:gap-4">
+                <a href="#highlights" class="px-6 py-2.5 rounded-full bg-lily border border-bronze/40 text-ink font-serif-title text-sm tracking-wider hover:bg-paperDark transition-all shadow-sm flex items-center space-x-2">
+                    <span>🖼️ 緬懷重點風采</span>
+                </a>
+                <a href="#tribute" class="px-6 py-2.5 rounded-full bg-bronze text-white font-serif-title text-sm tracking-wider hover:bg-bronzeDark transition-all shadow-sm flex items-center space-x-2">
+                    <span>🕯️ 線上點燈獻花</span>
+                </a>
+                <a href="#guestbook" class="px-6 py-2.5 rounded-full bg-lily border border-bronze/40 text-ink font-serif-title text-sm tracking-wider hover:bg-paperDark transition-all shadow-sm flex items-center space-x-2">
+                    <span>✍️ 留下追思感言</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分隔線 -->
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
+    </div>
+
+    <!-- 生平事略與公職風範 (Biography & Career Milestones) -->
+    <section id="biography" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Biography & Legacy</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">生平事略與公職風範</h2>
+            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- 追思序言卡片 -->
+        <div class="bg-lily/90 border border-bronze/25 rounded-2xl p-6 sm:p-9 shadow-sm mb-10 leading-relaxed text-ink/90">
+            <p class="font-serif-title text-base sm:text-lg leading-8 text-justify">
+                周萬順主任秘書畢生服務公職，為監察院資深且備受敬重的文官典範。他在任內恪盡職守、處事周延，從基層歷練至簡任第13職等主任秘書，始終秉持公正嚴明、謙沖自牧的風骨；對待部屬與後進更是傾囊相授、和藹提攜。退休之後，周主秘依舊保持熱愛運動、豁達開朗的生活態度，卻於民國115年11月23日因居家意外驟然辭世，消息傳來，令全體親友與昔日同仁震驚萬分、無限哀慟。
+            </p>
+        </div>
+
+        <!-- 三大公職與人生風範支柱（擇要嵌入代表性重點影像） -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+            <!-- 卡片 1 -->
+            <div class="bg-lily border border-bronze/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                <div class="relative aspect-[16/10] bg-paperDark overflow-hidden cursor-pointer group" onclick="openLightboxBySrc('971223_019.jpg')">
+                    <img src="971223_019.jpg" alt="民國97年監察院會議主席台旁協調院務" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute bottom-2 right-2 text-[11px] font-serif-title bg-ink/65 text-white/95 px-2.5 py-0.5 rounded-full backdrop-blur-sm">民國97年・院務協調</div>
+                </div>
+                <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <div class="w-9 h-9 rounded-lg bg-paperDark border border-bronze/30 flex items-center justify-center text-bronze shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <h3 class="font-serif-title text-lg font-bold text-ink tracking-wide">資深監察文官歷練</h3>
+                    </div>
+                    <p class="text-sm text-inkLight leading-7 flex-grow">
+                        歷任監察院簡任第10職等編纂、調查專員、人事室主任、國防委員會簡任秘書、簡任第12職等副處長，並榮任內政委員會、財政及經濟委員會簡任第13職等主任秘書。數十載公職生涯，擘劃協調、襄助院務，深獲長官信賴與同仁愛戴。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 卡片 2 -->
+            <div class="bg-lily border border-bronze/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                <div class="relative aspect-[16/10] bg-paperDark overflow-hidden cursor-pointer group" onclick="openLightboxBySrc('DSC05883.JPG')">
+                    <img src="DSC05883.JPG" alt="民國95年會議座談持麥克風溫厚致詞" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute bottom-2 right-2 text-[11px] font-serif-title bg-ink/65 text-white/95 px-2.5 py-0.5 rounded-full backdrop-blur-sm">民國95年・溫厚致詞</div>
+                </div>
+                <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <div class="w-9 h-9 rounded-lg bg-paperDark border border-bronze/30 flex items-center justify-center text-bronze shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        </div>
+                        <h3 class="font-serif-title text-lg font-bold text-ink tracking-wide">深耕法治教育宣導</h3>
+                    </div>
+                    <p class="text-sm text-inkLight leading-7 flex-grow">
+                        擔任財政及經濟委員會主任秘書期間，不辭辛勞代表監察院深入全台各級校園——足跡遍及宜蘭頭城國中、台東新生國中、台中鹿寮國中、台北縣重慶國中等校，向師生深入淺出介紹監察職權、組織功能與重大調查案件，播下法治與廉政的種子。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 卡片 3 -->
+            <div class="bg-lily border border-bronze/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                <div class="relative aspect-[16/10] bg-paperDark overflow-hidden cursor-pointer group" onclick="openLightboxBySrc('aiyu_charity_2009.jpg')">
+                    <img src="aiyu_charity_2009.jpg" alt="民國98年代表監察院愛心會致贈台北縣愛育發展中心物資" class="w-full h-full object-cover object-[50%_25%] group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute bottom-2 right-2 text-[11px] font-serif-title bg-ink/65 text-white/95 px-2.5 py-0.5 rounded-full backdrop-blur-sm">民國98年・愛心會送暖</div>
+                </div>
+                <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <div class="w-9 h-9 rounded-lg bg-paperDark border border-bronze/30 flex items-center justify-center text-bronze shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                        </div>
+                        <h3 class="font-serif-title text-lg font-bold text-ink tracking-wide">熱心公益與陽光風采</h3>
+                    </div>
+                    <p class="text-sm text-inkLight leading-7 flex-grow">
+                        多次代表監察院愛心會親赴台北縣愛育發展中心、忠義基金會致贈愛心物資與慰問金，並於八八風災後南下高雄營區關懷送暖；公餘亦熱愛游泳，屢次參與中央機關員工運動會，展現慈悲大愛、文武兼備的人生風采。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分隔線 -->
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
+    </div>
+
+    <!-- 重點風采精選特輯 (Curated Highlights Showcase) -->
+    <section id="highlights" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Featured Moments</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">歲月留芳・重點風采精選</h2>
+            <p class="text-sm text-inkLight mt-3 max-w-2xl mx-auto">
+                自珍藏影像中擇要精選六幀最具代表性的動人瞬間，涵蓋公職協調、伏案審閱、愛心公益、歲末歡唱與泳池風采，重溫周主秘最溫暖堅定的身影。
+            </p>
+            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- 互動焦點主展示卡 -->
+        <div class="bg-lily border border-bronze/25 rounded-3xl overflow-hidden shadow-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                <!-- 左側精選大圖 -->
+                <div class="lg:col-span-7 relative bg-ink/95 min-h-[260px] sm:min-h-[380px] lg:min-h-[430px] flex items-center justify-center overflow-hidden cursor-pointer group" onclick="openCurrentHighlightInLightbox()">
+                    <img id="highlightImg" src="971223_019.jpg" alt="重點風采精選相片" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.02]">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent pointer-events-none"></div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                        <span id="highlightDateBadge" class="text-xs font-serif-title bg-ink/70 px-3 py-1 rounded-full backdrop-blur-sm border border-white/15">民國97年12月</span>
+                        <span class="text-xs font-serif-title bg-bronze/90 px-3 py-1 rounded-full shadow-sm">點擊放大檢視</span>
+                    </div>
+                </div>
+
+                <!-- 右側重點導覽與圖說 -->
+                <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-lily">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span id="highlightTag" class="inline-block text-xs font-serif-title text-bronzeDark bg-paperDark px-3 py-1 rounded-full border border-bronze/20">公職與院務風采</span>
+                            <span id="highlightIndexText" class="text-xs font-serif-title text-inkLight">精選 1 / 6</span>
+                        </div>
+                        <h3 id="highlightTitle" class="font-serif-title text-xl sm:text-2xl font-bold text-ink tracking-wide mb-3">
+                            襄助院務・圓融協調
+                        </h3>
+                        <p id="highlightDesc" class="text-sm sm:text-base text-ink/85 leading-8 mb-6">
+                            民國97年監察院會議主席台旁，周主秘傾身微笑與王建煊前院長及委員溝通協調院務，展現資深主任秘書圓融幹練、沉穩周延的文官風骨。
+                        </p>
+                    </div>
+
+                    <!-- 六幀精選快速切換縮圖列 -->
+                    <div>
+                        <p class="text-[11px] font-serif-title text-inkLight tracking-widest mb-2.5">點選切換重點剪影</p>
+                        <div id="highlightThumbs" class="grid grid-cols-6 gap-1.5 sm:gap-2 mb-4">
+                            <!-- JS 動態渲染 -->
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t border-bronze/15">
+                            <div class="flex items-center space-x-2">
+                                <button onclick="stepHighlight(-1)" class="w-8 h-8 rounded-full border border-bronze/35 text-inkLight hover:bg-bronze hover:text-white flex items-center justify-center transition-colors" title="上一則精選">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                                </button>
+                                <button onclick="stepHighlight(1)" class="w-8 h-8 rounded-full border border-bronze/35 text-inkLight hover:bg-bronze hover:text-white flex items-center justify-center transition-colors" title="下一則精選">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                </button>
+                            </div>
+                            <button onclick="startMemorialSlideshow()" class="px-4 py-1.5 rounded-full bg-paperDark hover:bg-bronze hover:text-white text-bronzeDark text-xs font-serif-title tracking-wider border border-bronze/30 transition-colors flex items-center space-x-1.5">
+                                <span>▶ 播放追思幻燈片</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分隔線 -->
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
+    </div>
+
+    <!-- 音容宛在・影像追憶館 (Interactive Photo Gallery) -->
+    <section id="gallery" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Precious Memories</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">音容宛在・影像追憶館</h2>
+            <p class="text-sm text-inkLight mt-3 max-w-2xl mx-auto">精選收錄民國93年至101年間共 26 幀珍貴典藏留影，點擊任一相片可開啟高清燈箱與自動追思幻燈片模式，細細緬懷周主秘生前的溫暖風采。</p>
+            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- 場景分類篩選按鈕 -->
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" id="galleryFilters">
+            <button onclick="filterGallery('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-serif-title tracking-wider transition-all bg-bronze text-white shadow-sm">
+                全部珍貴留影 (<span id="count-all">26</span>)
+            </button>
+            <button onclick="filterGallery('official')" data-filter="official" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-serif-title tracking-wider transition-all bg-lily border border-bronze/30 text-inkLight hover:border-bronze hover:text-ink">
+                公職與院務風采 (<span id="count-official">6</span>)
+            </button>
+            <button onclick="filterGallery('charity')" data-filter="charity" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-serif-title tracking-wider transition-all bg-lily border border-bronze/30 text-inkLight hover:border-bronze hover:text-ink">
+                愛心公益與送暖 (<span id="count-charity">4</span>)
+            </button>
+            <button onclick="filterGallery('gathering')" data-filter="gathering" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-serif-title tracking-wider transition-all bg-lily border border-bronze/30 text-inkLight hover:border-bronze hover:text-ink">
+                同仁情誼與歡聚 (<span id="count-gathering">9</span>)
+            </button>
+            <button onclick="filterGallery('sports')" data-filter="sports" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-serif-title tracking-wider transition-all bg-lily border border-bronze/30 text-inkLight hover:border-bronze hover:text-ink">
+                運動風采與陽光活力 (<span id="count-sports">7</span>)
+            </button>
+        </div>
+
+        <!-- 相片網格 -->
+        <div id="photoGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+            <!-- 由 JavaScript 動態渲染 26 張精選珍貴相片 -->
+        </div>
+    </section>
+
+    <!-- 分隔線 -->
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
+    </div>
+
+    <!-- 線上獻花與點燈祈福 (Interactive Tribute) -->
+    <section id="tribute" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Online Tribute</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">線上點燈與敬獻白菊</h2>
+            <p class="text-sm text-inkLight mt-3">一盞心燈，一束清菊，願溫暖光亮伴隨周主秘遠行。</p>
+            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="bg-lily border border-bronze/30 rounded-3xl p-7 sm:p-10 shadow-sm text-center relative overflow-hidden">
+            <!-- 頂部微光裝飾 -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-24 bg-amber-200/20 blur-2xl pointer-events-none"></div>
+
+            <!-- 視覺化燭光與白菊意象 -->
+            <div class="flex justify-center items-center space-x-8 sm:space-x-14 my-4">
+                <!-- 祈福心燈 SVG -->
+                <div class="flex flex-col items-center">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-paperDark/80 border border-bronze/25 flex items-center justify-center relative shadow-inner">
+                        <div class="absolute inset-2 rounded-full bg-amber-400/15 animate-pulse"></div>
+                        <svg class="w-14 h-14 sm:w-16 sm:h-16" viewBox="0 0 64 64" fill="none">
+                            <!-- 燭火 -->
+                            <path class="candle-flame" d="M32 10C32 10 24 20 24 26C24 30.4183 27.5817 34 32 34C36.4183 34 40 30.4183 40 26C40 20 32 10 32 10Z" fill="url(#flameGrad)"/>
+                            <path class="candle-flame" d="M32 17C32 17 28 22.5 28 26C28 28.2091 29.7909 30 32 30C34.2091 30 36 28.2091 36 26C36 22.5 32 17 32 17Z" fill="#FFFBEB"/>
+                            <!-- 燭身 -->
+                            <rect x="23" y="35" width="18" height="20" rx="3" fill="#EFECE6" stroke="#A68A64" stroke-width="1.5"/>
+                            <path d="M18 55H46" stroke="#A68A64" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="flameGrad" x1="32" y1="10" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#F59E0B"/>
+                                    <stop offset="1" stop-color="#D97706"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="mt-3">
+                        <span class="block text-xs text-inkLight font-serif-title">累計祈福心燈</span>
+                        <span id="candleCount" class="font-serif-title text-2xl sm:text-3xl font-bold text-bronzeDark">128</span>
+                        <span class="text-xs text-inkLight">盞</span>
+                    </div>
+                </div>
+
+                <!-- 敬獻白菊/百合 SVG -->
+                <div class="flex flex-col items-center">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-paperDark/80 border border-bronze/25 flex items-center justify-center relative shadow-inner">
+                        <svg class="w-14 h-14 sm:w-16 sm:h-16" viewBox="0 0 64 64" fill="none">
+                            <!-- 莖葉 -->
+                            <path d="M32 34V56" stroke="#6B8E78" stroke-width="2.2" stroke-linecap="round"/>
+                            <path d="M32 46C26 45 22 41 21 37C26 37 30 40 32 44" fill="#84A590"/>
+                            <path d="M32 49C38 48 42 44 43 40C38 40 34 43 32 47" fill="#84A590"/>
+                            <!-- 白菊花瓣 -->
+                            <g transform="translate(32, 24)">
+                                <ellipse cx="0" cy="-11" rx="3.5" ry="9" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="0" cy="11" rx="3.5" ry="9" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="-11" cy="0" rx="9" ry="3.5" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="11" cy="0" rx="9" ry="3.5" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="-8" cy="-8" rx="3.5" ry="8.5" transform="rotate(-45 -8 -8)" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="8" cy="8" rx="3.5" ry="8.5" transform="rotate(-45 8 8)" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="8" cy="-8" rx="3.5" ry="8.5" transform="rotate(45 8 -8)" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <ellipse cx="-8" cy="8" rx="3.5" ry="8.5" transform="rotate(45 -8 8)" fill="#FFFFFF" stroke="#D8C8B0" stroke-width="1"/>
+                                <circle cx="0" cy="0" r="4.5" fill="#EAB308"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="mt-3">
+                        <span class="block text-xs text-inkLight font-serif-title">累計敬獻清菊</span>
+                        <span id="flowerCount" class="font-serif-title text-2xl sm:text-3xl font-bold text-bronzeDark">256</span>
+                        <span class="text-xs text-inkLight">束</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 互動按鈕區 -->
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="performTribute('candle', event)" class="group px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-600/90 to-bronze text-white font-serif-title tracking-wider shadow-sm hover:shadow-md active:scale-95 transition-all flex items-center justify-center space-x-2.5">
+                    <span class="text-lg group-hover:scale-110 transition-transform">🕯️</span>
+                    <span>點亮一盞祈福心燈</span>
+                </button>
+                <button onclick="performTribute('flower', event)" class="group px-7 py-3.5 rounded-full bg-paper border-2 border-bronze text-bronzeDark font-serif-title font-semibold tracking-wider shadow-sm hover:bg-bronze hover:text-white active:scale-95 transition-all flex items-center justify-center space-x-2.5">
+                    <span class="text-lg group-hover:scale-110 transition-transform">🌼</span>
+                    <span>敬獻一束素雅白菊</span>
+                </button>
+            </div>
+
+            <!-- 互動即時回饋訊息 -->
+            <div id="tributeFeedback" class="mt-5 min-h-[24px] text-sm font-serif-title text-bronzeDark transition-opacity duration-300 opacity-0">
+                感謝您的心意，祈福心燈已為周主秘點亮。
+            </div>
+        </div>
+    </section>
+
+    <!-- 分隔線 -->
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="h-px bg-gradient-to-r from-transparent via-bronze/35 to-transparent"></div>
+    </div>
+
+    <!-- 追思留言簿 (Condolence Guestbook) -->
+    <section id="guestbook" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="text-xs font-serif-title tracking-[0.3em] text-bronze uppercase">Condolence Guestbook</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-ink mt-2 tracking-wider">追思留言簿</h2>
+            <p class="text-sm text-inkLight mt-3">寫下您與周萬順主秘相處的點滴回憶與思念，讓這份溫暖長留於此。</p>
+            <div class="w-12 h-0.5 bg-bronze mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- 左側：撰寫追思表單 -->
+            <div class="lg:col-span-5 bg-lily border border-bronze/25 rounded-2xl p-6 sm:p-7 shadow-sm lg:sticky lg:top-24">
+                <h3 class="font-serif-title text-lg font-bold text-ink mb-5 pb-3 border-b border-bronze/15 flex items-center space-x-2">
+                    <span class="text-bronze">✒️</span>
+                    <span>敬撰追思感言</span>
+                </h3>
+                <form id="condolenceForm" onsubmit="submitCondolence(event)" class="space-y-4">
+                    <div>
+                        <label for="visitorName" class="block text-xs font-serif-title text-inkLight mb-1.5">您的姓名 / 署名 <span class="text-red-700">*</span></label>
+                        <input type="text" id="visitorName" required maxlength="30" placeholder="例如：王大明 或 財政及經濟委員會後進" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors">
+                    </div>
+                    <div>
+                        <label for="visitorRelation" class="block text-xs font-serif-title text-inkLight mb-1.5">與周主秘的淵源</label>
+                        <select id="visitorRelation" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors">
+                            <option value="監察院同仁">監察院同仁</option>
+                            <option value="受提攜後進">受提攜後進</option>
+                            <option value="親屬好友">親屬好友</option>
+                            <option value="愛心會與公益夥伴">愛心會與公益夥伴</option>
+                            <option value="泳池同好夥伴">泳池同好夥伴</option>
+                            <option value="教育界與法治宣導夥伴">教育界與法治宣導夥伴</option>
+                            <option value="社會各界敬悼">社會各界敬悼</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="visitorMessage" class="block text-xs font-serif-title text-inkLight mb-1.5">追思感言 <span class="text-red-700">*</span></label>
+                        <textarea id="visitorMessage" required rows="4" maxlength="500" placeholder="請寫下您對周主任秘書的懷念與祝福..." class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-bronze/30 text-sm text-ink focus:outline-none focus:border-bronze transition-colors resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-bronze text-white font-serif-title text-sm tracking-widest hover:bg-bronzeDark transition-colors shadow-sm">
+                        送出追思留言
+                    </button>
+                </form>
+            </div>
+
+            <!-- 右側：追思留言牆 -->
+            <div class="lg:col-span-7 space-y-5" id="messagesContainer">
+                <!-- 由 JS 渲染預設及新增的追思留言 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 (Footer) -->
+    <footer class="bg-paperDark/90 border-t border-bronze/20 py-10 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <p class="font-serif-title text-base sm:text-lg text-ink tracking-widest mb-2">
+                哲人日已遠，典型在夙昔
+            </p>
+            <p class="text-xs text-inkLight leading-relaxed">
+                敬悼 監察院故周萬順主任秘書 ｜ 謹以此線上追思紀念館永誌懷念
+            </p>
+        </div>
+    </footer>
+
+    <!-- 高清燈箱 (Lightbox Modal) -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-ink/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6" onclick="closeLightboxOnBackdrop(event)">
+        <div class="relative max-w-4xl w-full bg-lily rounded-2xl overflow-hidden shadow-2xl border border-bronze/40 flex flex-col max-h-[92vh]">
+            <!-- 右上角控制區：幻燈片播放 + 關閉 -->
+            <div class="absolute top-3 right-3 z-20 flex items-center space-x-2">
+                <button id="slideshowToggleBtn" onclick="toggleSlideshow()" class="px-3 h-9 rounded-full bg-ink/75 text-white hover:bg-bronze text-xs font-serif-title tracking-wider flex items-center space-x-1.5 transition-colors" title="自動播放或暫停幻燈片">
+                    <span id="slideshowIcon">▶</span>
+                    <span id="slideshowLabel">自動播放</span>
+                </button>
+                <button onclick="closeLightbox()" class="w-9 h-9 rounded-full bg-ink/75 text-white hover:bg-bronze flex items-center justify-center transition-colors" title="關閉預覽">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- 圖片容器 -->
+            <div class="relative bg-black/95 flex items-center justify-center overflow-hidden flex-grow min-h-[260px] sm:min-h-[420px]">
+                <!-- 上一張 -->
+                <button onclick="navigateLightbox(-1)" class="absolute left-3 z-10 w-10 h-10 rounded-full bg-ink/60 hover:bg-bronze text-white flex items-center justify-center transition-colors" title="上一張">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </button>
+
+                <img id="lightboxImg" src="" alt="珍貴追憶相片" class="max-h-[66vh] w-auto max-w-full object-contain transition-opacity duration-300">
+
+                <!-- 下一張 -->
+                <button onclick="navigateLightbox(1)" class="absolute right-3 z-10 w-10 h-10 rounded-full bg-ink/60 hover:bg-bronze text-white flex items-center justify-center transition-colors" title="下一張">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+
+            <!-- 圖說資訊列 -->
+            <div class="p-4 sm:p-6 bg-lily border-t border-bronze/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                        <span id="lightboxCategory" class="inline-block text-xs font-serif-title text-bronzeDark bg-paperDark px-2.5 py-0.5 rounded-full">分類</span>
+                        <span id="lightboxDate" class="inline-block text-xs font-serif-title text-inkLight">年代</span>
+                    </div>
+                    <h4 id="lightboxTitle" class="font-serif-title text-base sm:text-lg font-bold text-ink mb-1"></h4>
+                    <p id="lightboxCaption" class="font-serif-title text-sm text-inkLight leading-relaxed"></p>
+                </div>
+                <span id="lightboxCounter" class="text-xs font-serif-title text-inkLight shrink-0 self-end sm:self-center">1 / 26</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. 精選 26 張珍藏影像資料庫（民國93年至101年）
+        //    （對應本機圖檔、EXIF 年代、主題分類與人像構圖焦點）
+        // ==========================================
+        const photoMemories = [
+            // --- 一、公職與院務風采 (6) ---
+            {
+                src: '971223_019.jpg',
+                title: '襄助院務・圓融協調',
+                date: '民國97年12月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: true,
+                objectPos: '50% 20%',
+                caption: '監察院會議主席台旁，周主秘傾身微笑與王建煊前院長及委員溝通協調院務，展現資深主任秘書圓融幹練、沉穩周延的文官風骨。'
+            },
+            {
+                src: 'DSC05836.JPG',
+                title: '伏案審閱・思慮周密',
+                date: '民國95年12月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: true,
+                objectPos: '50% 22%',
+                caption: '會議席間手握鉛筆低頭專注審閱文件、逐字註記，一筆一畫皆展現周主秘對監察志業的嚴謹承擔與親力親為。'
+            },
+            {
+                src: 'DSC05883.JPG',
+                title: '溫厚致詞・春風化雨',
+                date: '民國95年12月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '座談會議中手持麥克風，面帶溫厚微笑侃侃而談，親切而有條理的溝通風采深植同仁心中。'
+            },
+            {
+                src: 'DSC03797.JPG',
+                title: '院內情誼・榮退祝福',
+                date: '民國95年7月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '於監察院內與同仁合影（左一為周主秘），共同見證同仁榮退紀念時刻，留下珍貴的公職同事情誼。'
+            },
+            {
+                src: 'DSC03799.JPG',
+                title: '參事室前・長官同仁合影',
+                date: '民國95年7月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '於監察院參事室走廊前與長官同仁並肩合影（右二為周主秘），謙和儒雅的文官風采令人懷念。'
+            },
+            {
+                src: 'DSC07216.JPG',
+                title: '辦公留影・端莊溫厚',
+                date: '民國94年1月',
+                category: 'official',
+                categoryLabel: '公職與院務風采',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '監察院辦公室內身著正裝與同仁親切合影（左二為周主秘），神情從容沉穩，流露長年共事的默契與情誼。'
+            },
+
+            // --- 二、愛心公益與送暖 (4) ---
+            {
+                src: 'aiyu_charity_2009.jpg',
+                title: '監察院愛心會・愛育送暖',
+                date: '民國98年4月',
+                category: 'charity',
+                categoryLabel: '愛心公益與送暖',
+                featured: true,
+                objectPos: '50% 22%',
+                caption: '代表監察院愛心會親赴台北縣愛育發展中心，致贈愛心會錦旗與整批生活物資予鄭主任，將關懷化為實際行動。'
+            },
+            {
+                src: 'DSCN2684.JPG',
+                title: '關懷忠義・大愛無私',
+                date: '民國99年10月',
+                category: 'charity',
+                categoryLabel: '愛心公益與送暖',
+                featured: true,
+                objectPos: '50% 22%',
+                caption: '與監察院同仁共同參訪忠義基金會，代表致贈慰問金與愛心物資，親切笑容傳遞滿滿社會溫暖。'
+            },
+            {
+                src: '980912_103.jpg',
+                title: '南下慰問・心手相連',
+                date: '民國98年9月',
+                category: 'charity',
+                categoryLabel: '愛心公益與送暖',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '八八風災後隨監察院同仁南下高雄安置營區關懷慰問，於「軍民一家 心手相連」營區前與同仁交流，綻放溫暖微笑。'
+            },
+            {
+                src: '980912_152.jpg',
+                title: '關懷災民・實地交流',
+                date: '民國98年9月',
+                category: 'charity',
+                categoryLabel: '愛心公益與送暖',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '於高雄慰問聯歡現場與高雄縣政府社會處人員親切交流關懷事宜，細心傾聽地方需求，盡顯仁愛胸懷。'
+            },
+
+            // --- 三、同仁情誼與歡聚 (9) ---
+            {
+                src: 'IMG_6072.JPG',
+                title: '監察院歲末餐會・同歡高歌',
+                date: '民國101年1月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: true,
+                objectPos: '50% 35%',
+                caption: '監察院歲末餐會舞台上，周主秘（左一）與同仁同披原民圖騰披肩手持麥克風登台高歌，毫無長官架子，展現極佳親和力與團隊向心力。'
+            },
+            {
+                src: 'DSC08291.JPG',
+                title: '音樂會舞台・溫馨合影',
+                date: '民國94年3月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '於音樂廳舞台鋼琴前與演奏家及親友合影，面露滿懷喜悅與驕傲的笑容，展現對藝文與家人的深厚情感。'
+            },
+            {
+                src: 'small_0275.jpg',
+                title: '慈祥燦笑・溫暖長存',
+                date: '民國98年10月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '喜慶宴會場合中親切燦爛的招牌笑容，溫潤如玉的長者神情，令所有親友與同仁倍感溫暖。'
+            },
+            {
+                src: '980912_168.jpg',
+                title: '戶外踏青・如沐春風',
+                date: '民國98年9月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '活動途中背著雙肩包與同仁閒話家常，綻放最真摯開懷的笑容，平易近人、如沐春風。'
+            },
+            {
+                src: '980912_263.jpg',
+                title: '聯誼歡聚・熱情高歌',
+                date: '民國98年9月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '55% 25%',
+                caption: '晚會聯誼活動中手持麥克風全神貫注、熱情致詞高歌的生動身影，總能帶動全場溫暖歡樂的氣氛。'
+            },
+            {
+                src: '980912_009.jpg',
+                title: '澄清湖畔・曲橋釣月',
+                date: '民國98年9月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '於高雄澄清湖「曲橋釣月」石碑前與同仁輕鬆合影（左一為周主秘），陽光微風中盡顯豁達悠然。'
+            },
+            {
+                src: '980912_017.jpg',
+                title: '湖光樹影・同仁眷屬同遊',
+                date: '民國98年9月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '澄清湖九曲橋畔與同仁及眷屬開心大合照，共享公餘出遊的珍貴時光。'
+            },
+            {
+                src: 'S_99.11.19_427.jpg',
+                title: '餐敘舉杯・儒雅從容',
+                date: '民國99年11月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '55% 25%',
+                caption: '晚宴餐敘中雙手優雅輕捧酒杯、眉眼含笑，舉手投足盡顯儒雅從容的君子氣度與真摯情誼。'
+            },
+            {
+                src: 'DSC03438.JPG',
+                title: '喜宴祝賀・笑逐顏開',
+                date: '民國93年11月',
+                category: 'gathering',
+                categoryLabel: '同仁情誼與歡聚',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '身著深色西裝出席親友喜宴，離席接過喜糖時展露真誠祝福的燦爛笑容。'
+            },
+
+            // --- 四、運動風采與陽光活力 (7) ---
+            {
+                src: 'IMG_2837.JPG',
+                title: '泳池競技・永不懈怠',
+                date: '民國100年7月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: true,
+                objectPos: '50% 22%',
+                caption: '中央機關員工運動會游泳競賽中，戴上紅泳帽與蛙鏡於第2水道出發台旁專注備戰，展現自律鍛鍊、永不懈怠的精神。'
+            },
+            {
+                src: 'IMAG0934.jpg',
+                title: '中央機關員工運動會・團隊榮耀',
+                date: '民國100年7月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '建國百年中央機關員工運動會場館前，周主秘（前排右二）與監察院參賽同仁及眷屬捧盃合影，洋溢團隊榮譽與歡樂氣息。'
+            },
+            {
+                src: 'DSCF0019.JPG',
+                title: '綠茵賽場・監察院精神',
+                date: '民國93年9月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '身穿繡有「監察院」字樣的白色運動衫於田徑場草坪輕鬆談笑，散發健康陽光與熱愛運動的青春活力。'
+            },
+            {
+                src: 'IMG_2749.JPG',
+                title: '泳館合影・提攜後進',
+                date: '民國100年7月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '運動會游泳場館內與同仁並肩合影（右為周主秘），神采奕奕、和藹可親，見證公餘同樂的美好時光。'
+            },
+            {
+                src: '99.06.29_S059.jpg',
+                title: '水中暢游・開懷歡呼',
+                date: '民國99年6月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 20%',
+                caption: '泳池中戴著銀色泳帽與蛙鏡高舉雙手燦爛大笑，自在暢游後的赤子之心感染每一位泳伴。'
+            },
+            {
+                src: '99.06.29_S031.jpg',
+                title: '池畔暖身・自律健康',
+                date: '民國99年6月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 22%',
+                caption: '熱愛游泳運動，下水前戴上泳帽專注進行肩部伸展暖身，微笑面對鏡頭，展現規律鍛鍊的健康神采。'
+            },
+            {
+                src: 'IMG_1334.JPG',
+                title: '泳後暢快・陽光燦笑',
+                date: '民國101年9月',
+                category: 'sports',
+                categoryLabel: '運動風采與陽光活力',
+                featured: false,
+                objectPos: '50% 15%',
+                caption: '泳池暢游後於池畔休憩，展露如陽光般爽朗純真的燦爛笑容，豁達開朗的身影永存親友與泳伴心中。'
+            }
+        ];
+
+        const featuredPhotos = photoMemories.filter(p => p.featured);
+        let currentHighlightIdx = 0;
+        let currentFilteredPhotos = [...photoMemories];
+        let currentLightboxIndex = 0;
+        let slideshowTimer = null;
+
+        // ==========================================
+        // 2. 重點風采精選區 (Featured Highlights)
+        // ==========================================
+        function renderHighlightSection() {
+            const item = featuredPhotos[currentHighlightIdx];
+            const imgEl = document.getElementById('highlightImg');
+            imgEl.src = item.src;
+            imgEl.alt = item.title;
+            imgEl.style.objectPosition = item.objectPos || '50% 25%';
+
+            document.getElementById('highlightDateBadge').textContent = item.date;
+            document.getElementById('highlightTag').textContent = item.categoryLabel;
+            document.getElementById('highlightIndexText').textContent = `精選 ${currentHighlightIdx + 1} / ${featuredPhotos.length}`;
+            document.getElementById('highlightTitle').textContent = item.title;
+            document.getElementById('highlightDesc').textContent = item.caption;
+
+            const thumbsEl = document.getElementById('highlightThumbs');
+            thumbsEl.innerHTML = featuredPhotos.map((p, i) => `
+                <button onclick="selectHighlight(${i})" class="relative aspect-[4/3] rounded-lg overflow-hidden border-2 transition-all ${i === currentHighlightIdx ? 'border-bronze ring-2 ring-bronze/30 scale-[1.03]' : 'border-transparent opacity-65 hover:opacity-100'}" title="${p.title}">
+                    <img src="${p.src}" alt="${p.title}" class="w-full h-full object-cover" style="object-position: ${p.objectPos || '50% 25%'};">
+                </button>
+            `).join('');
+        }
+
+        function selectHighlight(idx) {
+            currentHighlightIdx = idx;
+            renderHighlightSection();
+        }
+
+        function stepHighlight(step) {
+            currentHighlightIdx = (currentHighlightIdx + step + featuredPhotos.length) % featuredPhotos.length;
+            renderHighlightSection();
+        }
+
+        function openCurrentHighlightInLightbox() {
+            const item = featuredPhotos[currentHighlightIdx];
+            openLightboxBySrc(item.src);
+        }
+
+        // ==========================================
+        // 3. 影像追憶館相片牆與分類篩選
+        // ==========================================
+        function updateCategoryCounts() {
+            document.getElementById('count-all').textContent = photoMemories.length;
+            document.getElementById('count-official').textContent = photoMemories.filter(p => p.category === 'official').length;
+            document.getElementById('count-charity').textContent = photoMemories.filter(p => p.category === 'charity').length;
+            document.getElementById('count-gathering').textContent = photoMemories.filter(p => p.category === 'gathering').length;
+            document.getElementById('count-sports').textContent = photoMemories.filter(p => p.category === 'sports').length;
+        }
+
+        function renderGallery(filter = 'all') {
+            const grid = document.getElementById('photoGrid');
+            currentFilteredPhotos = filter === 'all'
+                ? [...photoMemories]
+                : photoMemories.filter(item => item.category === filter);
+
+            grid.innerHTML = currentFilteredPhotos.map((photo, idx) => `
+                <article onclick="openLightbox(${idx})" class="group bg-lily border border-bronze/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 cursor-pointer flex flex-col fade-in">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-paperDark">
+                        <img src="${photo.src}" alt="${photo.title} - ${photo.caption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style="object-position: ${photo.objectPos || '50% 25%'};">
+                        ${photo.featured ? '<span class="absolute top-3 left-3 text-[11px] font-serif-title tracking-wider bg-bronze/90 text-white px-2.5 py-0.5 rounded-full shadow-sm">精選重點</span>' : ''}
+                        <span class="absolute top-3 right-3 text-[11px] font-serif-title bg-ink/60 text-white/95 px-2.5 py-0.5 rounded-full backdrop-blur-sm">${photo.date}</span>
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4">
+                            <span class="text-xs text-white/95 font-serif-title tracking-wider bg-ink/65 px-2.5 py-1 rounded-full backdrop-blur-sm">點擊放大瀏覽</span>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="inline-block text-[11px] font-serif-title text-bronzeDark bg-paperDark px-2.5 py-0.5 rounded-full">${photo.categoryLabel}</span>
+                            </div>
+                            <h3 class="font-serif-title text-base font-bold text-ink mb-1.5">${photo.title}</h3>
+                            <p class="font-serif-title text-sm text-inkLight leading-relaxed">${photo.caption}</p>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function filterGallery(filter) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === filter) {
+                    btn.classList.remove('bg-lily', 'border', 'border-bronze/30', 'text-inkLight');
+                    btn.classList.add('bg-bronze', 'text-white', 'shadow-sm');
+                } else {
+                    btn.classList.add('bg-lily', 'border', 'border-bronze/30', 'text-inkLight');
+                    btn.classList.remove('bg-bronze', 'text-white', 'shadow-sm');
+                }
+            });
+            renderGallery(filter);
+        }
+
+        // ==========================================
+        // 4. 燈箱檢視器 (Lightbox) 與自動追思幻燈片
+        // ==========================================
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openLightboxBySrc(src) {
+            let idx = currentFilteredPhotos.findIndex(p => p.src === src);
+            if (idx === -1) {
+                filterGallery('all');
+                idx = currentFilteredPhotos.findIndex(p => p.src === src);
+            }
+            if (idx !== -1) {
+                openLightbox(idx);
+            }
+        }
+
+        function startMemorialSlideshow() {
+            filterGallery('all');
+            openLightbox(0);
+            if (!slideshowTimer) {
+                toggleSlideshow();
+            }
+        }
+
+        function toggleSlideshow() {
+            const btn = document.getElementById('slideshowToggleBtn');
+            const icon = document.getElementById('slideshowIcon');
+            const label = document.getElementById('slideshowLabel');
+
+            if (slideshowTimer) {
+                stopSlideshow();
+            } else {
+                slideshowTimer = setInterval(() => {
+                    navigateLightbox(1);
+                }, 4200);
+                icon.textContent = '⏸';
+                label.textContent = '暫停播放';
+                btn.classList.add('bg-bronze');
+                btn.classList.remove('bg-ink/75');
+            }
+        }
+
+        function stopSlideshow() {
+            if (slideshowTimer) {
+                clearInterval(slideshowTimer);
+                slideshowTimer = null;
+            }
+            const btn = document.getElementById('slideshowToggleBtn');
+            const icon = document.getElementById('slideshowIcon');
+            const label = document.getElementById('slideshowLabel');
+            if (btn && icon && label) {
+                icon.textContent = '▶';
+                label.textContent = '自動播放';
+                btn.classList.remove('bg-bronze');
+                btn.classList.add('bg-ink/75');
+            }
+        }
+
+        function closeLightbox() {
+            stopSlideshow();
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function closeLightboxOnBackdrop(e) {
+            if (e.target.id === 'lightboxModal') {
+                closeLightbox();
+            }
+        }
+
+        function navigateLightbox(step) {
+            currentLightboxIndex = (currentLightboxIndex + step + currentFilteredPhotos.length) % currentFilteredPhotos.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const item = currentFilteredPhotos[currentLightboxIndex];
+            document.getElementById('lightboxImg').src = item.src;
+            document.getElementById('lightboxCategory').textContent = item.categoryLabel;
+            document.getElementById('lightboxDate').textContent = item.date;
+            document.getElementById('lightboxTitle').textContent = item.title;
+            document.getElementById('lightboxCaption').textContent = item.caption;
+            document.getElementById('lightboxCounter').textContent = `${currentLightboxIndex + 1} / ${currentFilteredPhotos.length}`;
+        }
+
+        // 支援鍵盤左右鍵與 ESC 操作燈箱
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightboxModal');
+            if (modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+        });
+
+        // ==========================================
+        // 5. 線上點燈與獻花互動 (localStorage 持久化)
+        // ==========================================
+        const STORAGE_KEYS = {
+            CANDLES: 'zhou_wanshun_candles_v1',
+            FLOWERS: 'zhou_wanshun_flowers_v1',
+            MESSAGES: 'zhou_wanshun_messages_v1'
+        };
+
+        let candleTotal = parseInt(localStorage.getItem(STORAGE_KEYS.CANDLES)) || 128;
+        let flowerTotal = parseInt(localStorage.getItem(STORAGE_KEYS.FLOWERS)) || 256;
+
+        function updateTributeCounters() {
+            document.getElementById('candleCount').textContent = candleTotal.toLocaleString();
+            document.getElementById('flowerCount').textContent = flowerTotal.toLocaleString();
+        }
+
+        function performTribute(type, event) {
+            const feedbackEl = document.getElementById('tributeFeedback');
+
+            if (type === 'candle') {
+                candleTotal += 1;
+                localStorage.setItem(STORAGE_KEYS.CANDLES, candleTotal);
+                feedbackEl.textContent = '🕯️ 心燈已點亮，願溫暖光芒伴隨周主秘一路好走。';
+                spawnFloatingParticle(event, '🕯️');
+            } else {
+                flowerTotal += 1;
+                localStorage.setItem(STORAGE_KEYS.FLOWERS, flowerTotal);
+                feedbackEl.textContent = '🌼 清雅白菊已敬獻，謹致上最深切的哀思與敬意。';
+                spawnFloatingParticle(event, '🌼');
+            }
+
+            updateTributeCounters();
+            feedbackEl.classList.remove('opacity-0');
+            clearTimeout(window.feedbackTimer);
+            window.feedbackTimer = setTimeout(() => {
+                feedbackEl.classList.add('opacity-0');
+            }, 3500);
+        }
+
+        // 飄浮花瓣/燭光特效
+        function spawnFloatingParticle(event, symbol) {
+            const rect = event.currentTarget.getBoundingClientRect();
+            for (let i = 0; i < 4; i++) {
+                const el = document.createElement('div');
+                el.className = 'floating-petal text-xl select-none';
+                el.textContent = symbol;
+                const offsetX = (Math.random() - 0.5) * 90;
+                el.style.left = `${rect.left + rect.width / 2 + offsetX}px`;
+                el.style.top = `${rect.top}px`;
+                el.style.animationDelay = `${i * 0.12}s`;
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 3000);
+            }
+        }
+
+        // ==========================================
+        // 6. 追思留言簿 (預設真摯留言 + 訪客新增)
+        // ==========================================
+        const defaultMessages = [
+            {
+                name: '財政及經濟委員會 昔日同仁',
+                relation: '監察院同仁',
+                date: '115年11月24日',
+                content: '驚聞周主秘仙逝，全體同仁萬分震驚與不捨。猶記您在財政及經濟委員會擔任主任秘書期間，對每件調查報告與院務協調都親力親為、思慮周密；更常常關心後輩的生活與工作，毫無官架子。您的風範與溫暖，我們永遠銘記在心。'
+            },
+            {
+                name: '受您提攜的晚輩 陳敬上',
+                relation: '受提攜後進',
+                date: '115年11月24日',
+                content: '感謝主秘在公職路上對後進的耐心指導與提攜。每次向您請益，您總是帶著那抹親切溫厚的微笑，春風化雨般為我們指點迷津。看著照片裡您熟悉的笑容，彷彿您未曾遠行。主秘，一路好走！'
+            },
+            {
+                name: '監察院愛心會 同行夥伴',
+                relation: '愛心會與公益夥伴',
+                date: '115年11月25日',
+                content: '還記得跟隨周主秘一起前往愛育發展中心、忠義基金會致贈愛心物資，以及八八風災後南下慰問的點點滴滴。您總是親切彎下身傾聽需求，用最真誠的笑容傳遞溫暖。您的善心與仁厚，將永遠留在我們心中。'
+            },
+            {
+                name: '監察院泳隊 昔日泳伴',
+                relation: '泳池同好夥伴',
+                date: '115年11月25日',
+                content: '懷念在泳池畔與您一起暖身、暢游以及並肩參加中央機關員工運動會的美好時光！您總是那麼自律、充滿朝氣，游完泳後爽朗的笑聲總能感染周遭每一個人。願您在另一個世界依舊自在悠游、無憂無慮。'
+            },
+            {
+                name: '校園法治宣導同行夥伴',
+                relation: '教育界與法治宣導夥伴',
+                date: '115年11月26日',
+                content: '還記得當年隨主秘前往宜蘭頭城國中、台東新生國中與台中鹿寮國中進行法治宣導，您不辭舟車勞頓，只為讓年輕學子了解監察職權與廉政精神。這份對國家與教育的熱忱，令人由衷敬佩。'
+            }
+        ];
+
+        function getMessages() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEYS.MESSAGES);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    return [...parsed, ...defaultMessages];
+                }
+            } catch (e) {
+                console.error('讀取留言失敗', e);
+            }
+            return defaultMessages;
+        }
+
+        function escapeHTML(str) {
+            return str.replace(/[&<>"']/g, (m) => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        function renderMessages() {
+            const container = document.getElementById('messagesContainer');
+            const messages = getMessages();
+
+            container.innerHTML = messages.map(msg => `
+                <div class="bg-lily border border-bronze/20 rounded-2xl p-6 shadow-sm fade-in">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2.5 border-b border-bronze/10">
+                        <div class="flex items-center space-x-2.5">
+                            <span class="w-8 h-8 rounded-full bg-paperDark border border-bronze/30 flex items-center justify-center font-serif-title text-xs font-bold text-bronzeDark">
+                                ${escapeHTML(msg.name.charAt(0))}
+                            </span>
+                            <div>
+                                <h4 class="font-serif-title text-sm sm:text-base font-bold text-ink">${escapeHTML(msg.name)}</h4>
+                                <span class="text-xs text-bronzeDark">${escapeHTML(msg.relation)}</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-inkLight font-serif-title">${escapeHTML(msg.date)}</span>
+                    </div>
+                    <p class="text-sm text-ink/90 leading-7 whitespace-pre-line">${escapeHTML(msg.content)}</p>
+                </div>
+            `).join('');
+        }
+
+        function submitCondolence(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('visitorName');
+            const relationInput = document.getElementById('visitorRelation');
+            const messageInput = document.getElementById('visitorMessage');
+
+            const name = nameInput.value.trim();
+            const relation = relationInput.value;
+            const content = messageInput.value.trim();
+
+            if (!name || !content) return;
+
+            const now = new Date();
+            const rocYear = now.getFullYear() - 1911;
+            const dateStr = `${rocYear}年${now.getMonth() + 1}月${now.getDate()}日`;
+
+            const newEntry = { name, relation, date: dateStr, content };
+
+            try {
+                const existingUserMessages = JSON.parse(localStorage.getItem(STORAGE_KEYS.MESSAGES) || '[]');
+                existingUserMessages.unshift(newEntry);
+                localStorage.setItem(STORAGE_KEYS.MESSAGES, JSON.stringify(existingUserMessages));
+            } catch (e) {
+                console.error('儲存留言失敗', e);
+            }
+
+            nameInput.value = '';
+            messageInput.value = '';
+            renderMessages();
+        }
+
+        // ==========================================
+        // 7. Web Audio API 靜謐鋼琴/古琴環境音合成器
+        // ==========================================
+        let audioCtx = null;
+        let isPlayingAudio = false;
+        let ambientInterval = null;
+
+        function toggleAmbientMusic() {
+            const btn = document.getElementById('audioToggleBtn');
+            const label = document.getElementById('audioLabel');
+            const icon = document.getElementById('audioIcon');
+
+            if (!isPlayingAudio) {
+                startAmbientSynth();
+                isPlayingAudio = true;
+                label.textContent = '靜謐琴音播放中';
+                btn.classList.add('bg-bronze/15', 'border-bronze');
+                icon.innerHTML = `<svg class="w-4 h-4 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>`;
+            } else {
+                stopAmbientSynth();
+                isPlayingAudio = false;
+                label.textContent = '開啟靜謐琴音';
+                btn.classList.remove('bg-bronze/15', 'border-bronze');
+                icon.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"></path></svg>`;
+            }
+        }
+
+        function startAmbientSynth() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+
+            // 典雅五聲音階 (宮商角徵羽：C4, D4, E4, G4, A4, C5, D5, E5)
+            const pentatonicNotes = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25];
+            let step = 0;
+            const melodySequence = [0, 2, 4, 5, 4, 2, 1, 3, 2, 0];
+
+            function playSoftNote() {
+                if (!audioCtx || !isPlayingAudio) return;
+                const now = audioCtx.currentTime;
+                const freq = pentatonicNotes[melodySequence[step % melodySequence.length]];
+                step++;
+
+                const osc = audioCtx.createOscillator();
+                const overtone = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+
+                // 加入極輕柔的泛音增加古琴/鋼琴溫潤感
+                overtone.type = 'triangle';
+                overtone.frequency.setValueAtTime(freq * 2, now);
+
+                const overtoneGain = audioCtx.createGain();
+                overtoneGain.gain.setValueAtTime(0.008, now);
+
+                gainNode.gain.setValueAtTime(0.0001, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.045, now + 0.18);
+                gainNode.gain.exponentialRampToValueAtTime(0.0001, now + 3.6);
+
+                osc.connect(gainNode);
+                overtone.connect(overtoneGain);
+                overtoneGain.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+
+                osc.start(now);
+                overtone.start(now);
+                osc.stop(now + 3.8);
+                overtone.stop(now + 3.8);
+            }
+
+            playSoftNote();
+            ambientInterval = setInterval(playSoftNote, 2600);
+        }
+
+        function stopAmbientSynth() {
+            if (ambientInterval) {
+                clearInterval(ambientInterval);
+                ambientInterval = null;
+            }
+        }
+
+        // 初始化頁面
+        window.addEventListener('DOMContentLoaded', () => {
+            updateCategoryCounts();
+            renderHighlightSection();
+            renderGallery('all');
+            updateTributeCounters();
+            renderMessages();
+        });
+    </script>
+</body>
+</html>
